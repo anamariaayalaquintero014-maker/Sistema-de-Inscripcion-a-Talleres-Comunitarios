@@ -1,0 +1,25 @@
+DOCUMENTACIÓN DEL PROYECTO
+
+Este sistema permite registrar inscripciones a talleres comunitarios usando Node.js, Express y SQLite.
+
+1. El archivo server.js crea el servidor y define las rutas:
+   - GET /api/inscripciones → devuelve todas las inscripciones.
+   - POST /api/inscripciones → guarda una nueva inscripción.
+   - DELETE /api/inscripciones/:id → elimina una inscripción.
+
+2. La carpeta public contiene el frontend:
+   - index.html → formulario y estructura visual.
+   - estilos.css → diseño y colores.
+   - script.js → lógica para enviar datos y mostrar resultados.
+
+3. La base de datos SQLite se guarda en data/inscripciones.db.
+   - Se crea automáticamente al iniciar el servidor.
+   - Contiene la tabla “inscripciones” con los campos definidos en server.js.
+
+4. Validaciones:
+   - Se realizan tanto en el frontend como en el backend para garantizar datos correctos.
+
+5. Ejecución:
+   - Instalar dependencias con `npm install`.
+   - Iniciar el servidor con `npm start`.
+   - Abrir el navegador en `http://localhost:3000`.
